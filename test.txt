@@ -1,1 +1,32 @@
 This is a change
+
+git checkout master
+git pull
+git checkout -b feature-branch
+
+
+Recommendation for future (VERY IMPORTANT)
+
+Always create branches from the base branch
+
+git checkout master
+git pull
+git checkout -b feature-branch
+
+
+Avoids 99% of PR problems.
+
+🔍 Optional checks
+git log --oneline --graph --all
+git submodule status
+
+
+If you want, I can:
+
+Help you remove the accidental submodule
+
+Show proper PR workflow
+
+Explain fast-forward vs merge commit
+
+Clean this repo professionally
