@@ -1,1 +1,1 @@
-Hi This is a test of Git
+Hi This is a test of Git. This a new branch
